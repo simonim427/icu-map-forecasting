@@ -11,3 +11,6 @@ wheels/
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+
+# Slides, report drafts and study notes: kept locally, not part of the repository or the zip
+not_for_submission/
